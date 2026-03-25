@@ -1,0 +1,5 @@
+gTTS
+PyPDF2
+deep-translator
+tkinterdnd2
+pyttsx3
